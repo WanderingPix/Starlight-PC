@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Rust
+/target
+
+# other
+.direnv
+.claude
